@@ -1,0 +1,283 @@
+/* ================= NAVBAR ================= */
+
+/* القسم العلوي الأسود */
+.nav-top {
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+}
+
+.nav-left {
+  font-weight: bold;
+}
+
+/* أيقونات القسم العلوي */
+.nav-right {
+  display: flex;
+  gap: 18px;
+}
+
+.icon {
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* القسم البيج (المدمج) */
+.nav-main {
+  background-color: #f2e6d8; /* بيج */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 40px;
+}
+
+/* المنتصف */
+.nav-center {
+  flex: 1;
+  text-align: center;
+}
+
+.store-name {
+  margin: 0;
+}
+
+.nav-tabs {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.nav-tabs span {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* البحث */
+.nav-search {
+  position: relative;
+}
+
+.nav-search input {
+  width: 160px;
+  padding: 8px 35px 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #aaa;
+  font-size: 14px;
+}
+
+.search-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #555;
+  pointer-events: none;
+}
+/* ===== PAGE CENTERED CARD ===== */
+
+.page-card {
+  background-color: #f8f0e8; /* بيج فاتح */
+  border-radius: 20px;        /* حواف دائرية */
+  box-shadow: 0 0 15px rgba(0,0,0,0.1); /* توهج / ظل خفيف */
+  padding: 40px;
+  max-width: 500px;           /* عرض مناسب */
+  width: 90%;                 /* يتناسب مع الشاشات الصغيرة */
+  text-align: center;
+}
+
+/* لف المركزية الكاملة في الصفحة */
+.page-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 130px); /* خصم Navbar */
+  background-color: #f5f2f0;       /* خلفية عامة فاتحة */
+}
+
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f8f8;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  color: #222;
+}
+
+p {
+  color: #555;
+}
+.login-container {
+  width: 380px;
+  background-color: #f5e6d3; /* بيج */
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(196, 164, 132, 0.6);
+  position: relative;
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.login-container input:focus {
+  border-color: #c4a484;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 14px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  opacity: 0.85;
+}
+
+.login-footer {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.login-footer span {
+  color: #a87c4f;
+  cursor: pointer;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+/* خلفية شفافة تغطي الشاشة كاملة */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.3); /* غامق قليلاً */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* محتوى النافذة */
+.modal-content {
+  background-color: #fdf0e3; /* بيج */
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  padding: 30px;
+  max-width: 450px;
+  width: 90%;
+  position: relative;
+  text-align: center;
+}
+
+/* زر الإغلاق */
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+.register-container {
+  width: 420px;
+  background-color: #f5e6d3; /* بيج */
+  padding: 30px;
+  border-radius: 22px;
+  box-shadow: 0 0 28px rgba(196, 164, 132, 0.65);
+  position: relative;
+  text-align: center;
+}
+
+.register-container h2 {
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.register-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.register-container input:focus {
+  border-color: #c4a484;
+}
+
+.register-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 16px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.register-btn:hover {
+  opacity: 0.85;
+}
+
+.register-footer {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.register-footer span {
+  color: #a87c4f;
+  cursor: pointer;
+}
+
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
